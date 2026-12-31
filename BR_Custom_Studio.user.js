@@ -25,6 +25,25 @@
             text: '#f1f2f6',
             accent: '#e53946'
         },
+         gradient: {
+            enabled: true,
+            color1: '#8b0024',
+            color2: '#161830',
+            angle: 135,
+            cardOpacity: 65
+        },
+        fontSize: 14,
+        compact: false,
+        customCSS: '',
+        templates: [
+            { id: 'welcome', name: 'Приветствие', text: 'Здравствуйте! Спасибо за обращение.' },
+            { id: 'details', name: 'Запрос подробностей', text: 'Пожалуйста, предоставьте дополнительные подробности.' },
+            { id: 'thanks', name: 'Благодарность', text: 'Спасибо за предоставленную информацию!' }
+        ],
+        replyCategories: [],
+        launchPosition: null,
+        titleOverrides: {}
+    };
         fontSize: 14,
         compact: false,
         customCSS: '',
@@ -74,6 +93,11 @@
                 ...clone(DEFAULTS),
                 ...saved,
                 colors: { ...DEFAULTS.colors, ...(saved.colors || {}) },
+                gradient: { ...DEFAULTS.gradient, ...(saved.gradient || {}) }, // <-- вставить сюда
+                templates: Array.isArray(saved.templates) ? saved.templates : clone(DEFAULTS.templates),
+                ...clone(DEFAULTS),
+                ...saved,
+                colors: { ...DEFAULTS.colors, ...(saved.colors || {}) },
                 templates: Array.isArray(saved.templates) ? saved.templates : clone(DEFAULTS.templates),
                 replyCategories: Array.isArray(saved.replyCategories) ? saved.replyCategories : [],
                 launchPosition: saved.launchPosition && typeof saved.launchPosition === 'object'
@@ -120,26 +144,73 @@
 
         applyAppearance();
     }
-        function applyAppearance() {
+            function hexToRgba(hex, opacityPercent) {
+        const clean = hex.replace('#', '');
+        const r = parseInt(clean.substring(0, 2), 16) || 20;
+        const g = parseInt(clean.substring(2, 4), 16) || 20;
+        const b = parseInt(clean.substring(4, 6), 16) || 25;
+        const alpha = Math.max(0.15, Math.min(1, opacityPercent / 100));
+        return `rgba(${r}, ${g}, ${b}, ${alpha.toFixed(2)})`;
+    }
+
+    function applyAppearance() {
         const colors = settings.colors;
+        const grad = settings.gradient || DEFAULTS.gradient;
         const isNative = settings.theme === 'native';
+
+        const bgRule = grad.enabled
+            ? `linear-gradient(${grad.angle}deg, ${grad.color1}, ${grad.color2}) fixed`
+            : colors.background;
+
+        const cardBg = grad.enabled
+            ? hexToRgba(colors.card, grad.cardOpacity)
+            : colors.card;
+
+        const headerBg = grad.enabled
+            ? hexToRgba(colors.card, Math.min(95, Number(grad.cardOpacity) + 15))
+            : colors.card;
+
+        const blurRule = grad.enabled ? 'backdrop-filter: blur(8px) !important;' : '';
+
         const compactRules = settings.compact
             ? '.block-container,.block-body,.block-row,.message-cell--main,.structItem-cell{padding-top:8px!important;padding-bottom:8px!important}'
             : '';
 
         pageStyle.textContent = isNative ? '' : `
-            :root { color-scheme: dark; --brcs-bg: ${colors.background}; --brcs-card: ${colors.card}; --brcs-text: ${colors.text}; --brcs-accent: ${colors.accent}; }
-            body { background: var(--brcs-bg) !important; color: var(--brcs-text) !important; }
+            :root {
+                color-scheme: dark;
+                --brcs-bg: ${colors.background};
+                --brcs-card: ${cardBg};
+                --brcs-text: ${colors.text};
+                --brcs-accent: ${colors.accent};
+            }
+            html, body, .p-pageWrapper {
+                background: ${bgRule} !important;
+                background-attachment: fixed !important;
+                color: var(--brcs-text) !important;
+            }
             .p-body, .p-body-inner, .block-container, .block-body, .block-row,
             .structItem, .message, .message-cell--main, .message-cell--user,
             .block-minorHeader, .block-header, .menu, .menu-content, .overlay,
-            .tabs, .tabPanes, .formRow, .inputGroup, .notice { color: var(--brcs-text) !important; }
+            .tabs, .tabPanes, .formRow, .inputGroup, .notice {
+                color: var(--brcs-text) !important;
+            }
             .block-container, .block-body, .block-row, .structItem,
             .message-cell--main, .message-cell--user, .menu-content,
-            .overlay, .formRow, .notice { background-color: var(--brcs-card) !important; }
-            .p-header, .p-nav, .p-sectionLinks, .block-header, .block-minorHeader { background-color: var(--brcs-card) !important; }
+            .overlay, .formRow, .notice, .node-body {
+                background-color: var(--brcs-card) !important;
+                border-color: rgba(255, 255, 255, 0.1) !important;
+                ${blurRule}
+            }
+            .p-header, .p-nav, .p-navSticky, .p-sectionLinks, .block-header, .block-minorHeader {
+                background-color: ${headerBg} !important;
+                ${blurRule}
+            }
             a, .p-navEl-link, .tabs-tab.is-active, .button--link { color: var(--brcs-accent) !important; }
-            input, textarea, select, .fr-element, [contenteditable="true"] { background-color: var(--brcs-card) !important; color: var(--brcs-text) !important; }
+            input, textarea, select, .fr-element, [contenteditable="true"] {
+                background-color: var(--brcs-card) !important;
+                color: var(--brcs-text) !important;
+            }
             .button:not(.button--link), button.button { background: var(--brcs-accent) !important; color: #fff !important; }
             .p-body { font-size: ${Number(settings.fontSize) || 14}px !important; }
             ${compactRules}
@@ -259,6 +330,14 @@
                 .footer{display:flex;gap:8px;padding:12px 14px;border-top:1px solid #ffffff14;background:#191b22}
                 .footer .btn{flex:1}
                 @media(max-width:520px){#brcs-launch{right:14px;bottom:14px}#brcs-panel{right:10px;bottom:78px}}
+                .brcs-seg{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:3px;border-radius:10px;background:#20232b;border:1px solid #ffffff16;margin-bottom:12px}
+.brcs-seg button{border:0;border-radius:7px;padding:7px;background:transparent;color:#aeb5c4;font-weight:600;cursor:pointer;font-size:12px}
+.brcs-seg button.active{background:#e53946;color:#fff}
+.brcs-preview{height:34px;border-radius:10px;border:1px solid #ffffff24;margin-bottom:12px;transition:background .15s ease}
+.brcs-presets{display:flex;gap:8px;margin-bottom:12px;flex-wrap:wrap}
+.brcs-preset-dot{width:30px;height:30px;border-radius:50%;border:2px solid #ffffff30;cursor:pointer;padding:0;transition:transform .12s}
+.brcs-preset-dot:hover{transform:scale(1.1)}
+.brcs-range{width:100%;accent-color:#e53946}
             </style>
 
             <button id="brcs-launch" title="Открыть BLACK RUSSIA Custom Studio">BR</button>
@@ -281,34 +360,71 @@
 
                 <main class="content">
                     <section class="section active" data-section="appearance">
-                        <div class="field">
-                            <label for="brcs-theme">Готовая тема</label>
-                            <select id="brcs-theme">
-                                <option value="native">Стандартный дизайн форума</option>
-                                <option value="blackRed">Black / Red</option>
-                                <option value="graphite">Graphite / Gold</option>
-                                <option value="midnight">Midnight Blue</option>
-                                <option value="purple">Dark Purple</option>
-                                <option value="custom">Мои цвета</option>
-                            </select>
-                        </div>
+    <div class="brcs-seg">
+        <button type="button" id="brcs-mode-solid">Сплошной</button>
+        <button type="button" id="brcs-mode-grad">Градиент</button>
+    </div>
 
-                        <div class="grid2">
-                            <div class="field"><label for="brcs-bg">Фон страницы</label><input id="brcs-bg" type="color"></div>
-                            <div class="field"><label for="brcs-card">Фон блоков</label><input id="brcs-card" type="color"></div>
-                            <div class="field"><label for="brcs-text">Цвет текста</label><input id="brcs-text" type="color"></div>
-                            <div class="field"><label for="brcs-accent">Акцентный цвет</label><input id="brcs-accent" type="color"></div>
-                        </div>
+    <div id="brcs-grad-box">
+        <div class="field">
+            <label>Превью градиента</label>
+            <div id="brcs-grad-preview" class="brcs-preview"></div>
+        </div>
 
-                        <div class="field">
-                            <label for="brcs-font">Размер текста: <span id="brcs-font-value"></span> px</label>
-                            <input id="brcs-font" type="range" min="12" max="20" step="1" style="width:100%;accent-color:#e53946">
-                        </div>
+        <div class="field">
+            <label>Готовые пресеты</label>
+            <div class="brcs-presets">
+                <button type="button" class="brcs-preset-dot" data-c1="#8b0024" data-c2="#161830" data-a="135" style="background:linear-gradient(135deg,#8b0024,#161830)" title="Black Russia"></button>
+                <button type="button" class="brcs-preset-dot" data-c1="#0f2027" data-c2="#2c5364" data-a="120" style="background:linear-gradient(120deg,#0f2027,#2c5364)" title="Океан"></button>
+                <button type="button" class="brcs-preset-dot" data-c1="#23074d" data-c2="#cc5333" data-a="45" style="background:linear-gradient(45deg,#23074d,#cc5333)" title="Закат"></button>
+                <button type="button" class="brcs-preset-dot" data-c1="#1a1a2e" data-c2="#533483" data-a="135" style="background:linear-gradient(135deg,#1a1a2e,#533483)" title="Неон"></button>
+                <button type="button" class="brcs-preset-dot" data-c1="#134e5e" data-c2="#71b280" data-a="160" style="background:linear-gradient(160deg,#134e5e,#71b280)" title="Изумруд"></button>
+            </div>
+        </div>
 
-                        <label class="check"><input id="brcs-compact" type="checkbox"> Компактные блоки форума</label>
-                        <div class="hint">Изменения дизайна видны только в твоём браузере. Они не меняют оформление для других пользователей.</div>
-                    </section>
+        <div class="grid2">
+            <div class="field"><label for="brcs-g1">Цвет 1 (Основной)</label><input id="brcs-g1" type="color"></div>
+            <div class="field"><label for="brcs-g2">Цвет 2 (Градиент)</label><input id="brcs-g2" type="color"></div>
+        </div>
 
+        <div class="field">
+            <label for="brcs-gangle">Угол градиента: <span id="brcs-gangle-val">135</span>°</label>
+            <input id="brcs-gangle" class="brcs-range" type="range" min="0" max="360" step="1">
+        </div>
+
+        <div class="field">
+            <label for="brcs-gopacity">Прозрачность блоков: <span id="brcs-gopacity-val">65</span>%</label>
+            <input id="brcs-gopacity" class="brcs-range" type="range" min="25" max="95" step="1">
+        </div>
+    </div>
+
+    <div class="field">
+        <label for="brcs-theme">Готовая тема</label>
+        <select id="brcs-theme">
+            <option value="native">Стандартный дизайн форума</option>
+            <option value="blackRed">Black / Red</option>
+            <option value="graphite">Graphite / Gold</option>
+            <option value="midnight">Midnight Blue</option>
+            <option value="purple">Dark Purple</option>
+            <option value="custom">Мои цвета</option>
+        </select>
+    </div>
+
+    <div class="grid2">
+        <div class="field"><label for="brcs-bg">Фон страницы</label><input id="brcs-bg" type="color"></div>
+        <div class="field"><label for="brcs-card">Фон блоков</label><input id="brcs-card" type="color"></div>
+        <div class="field"><label for="brcs-text">Цвет текста</label><input id="brcs-text" type="color"></div>
+        <div class="field"><label for="brcs-accent">Акцентный цвет</label><input id="brcs-accent" type="color"></div>
+    </div>
+
+    <div class="field">
+        <label for="brcs-font">Размер текста: <span id="brcs-font-value"></span> px</label>
+        <input id="brcs-font" class="brcs-range" type="range" min="12" max="20" step="1">
+    </div>
+
+    <label class="check"><input id="brcs-compact" type="checkbox"> Компактные блоки форума</label>
+    <div class="hint">Изменения дизайна видны только в твоём браузере.</div>
+</section>
                     <section class="section" data-section="templates">
                         <div class="reply-category-bar">
                             <div class="field">
@@ -466,6 +582,68 @@
             applyAppearance();
             saveSettings();
         });
+                    const updateGradUI = () => {
+            const g = settings.gradient;
+            $('#brcs-mode-solid').classList.toggle('active', !g.enabled);
+            $('#brcs-mode-grad').classList.toggle('active', g.enabled);
+            $('#brcs-grad-box').style.display = g.enabled ? 'block' : 'none';
+            $('#brcs-grad-preview').style.background = `linear-gradient(${g.angle}deg, ${g.color1}, ${g.color2})`;
+            $('#brcs-gangle-val').textContent = g.angle;
+            $('#brcs-gopacity-val').textContent = g.cardOpacity;
+        };
+
+        $('#brcs-mode-solid').addEventListener('click', () => {
+            settings.gradient.enabled = false;
+            updateGradUI();
+            applyAppearance();
+            saveSettings();
+        });
+
+        $('#brcs-mode-grad').addEventListener('click', () => {
+            settings.gradient.enabled = true;
+            if (settings.theme === 'native') settings.theme = 'custom';
+            $('#brcs-theme').value = settings.theme;
+            updateGradUI();
+            applyAppearance();
+            saveSettings();
+        });
+
+        shadow.querySelectorAll('.brcs-preset-dot').forEach(dot => {
+            dot.addEventListener('click', () => {
+                settings.gradient.enabled = true;
+                settings.gradient.color1 = dot.dataset.c1;
+                settings.gradient.color2 = dot.dataset.c2;
+                settings.gradient.angle = Number(dot.dataset.a);
+                if (settings.theme === 'native') settings.theme = 'custom';
+                syncControls();
+                applyAppearance();
+                saveSettings();
+            });
+        });
+
+        ['g1', 'g2'].forEach(id => {
+            $(`#brcs-${id}`).addEventListener('input', event => {
+                settings.gradient[id === 'g1' ? 'color1' : 'color2'] = event.target.value;
+                updateGradUI();
+                applyAppearance();
+            });
+            $(`#brcs-${id}`).addEventListener('change', saveSettings);
+        });
+
+        $('#brcs-gangle').addEventListener('input', event => {
+            settings.gradient.angle = Number(event.target.value);
+            updateGradUI();
+            applyAppearance();
+        });
+        $('#brcs-gangle').addEventListener('change', saveSettings);
+
+        $('#brcs-gopacity').addEventListener('input', event => {
+            settings.gradient.cardOpacity = Number(event.target.value);
+            updateGradUI();
+            applyAppearance();
+        });
+        $('#brcs-gopacity').addEventListener('change', saveSettings);
+
 
         $('#brcs-add-category').addEventListener('click', () => {
             const name = $('#brcs-new-category').value.trim();
@@ -564,6 +742,17 @@
         $('#brcs-compact').checked = Boolean(settings.compact);
         $('#brcs-custom-css').value = settings.customCSS || '';
         $('#brcs-local-title').value = settings.titleOverrides[currentPageKey()] || '';
+                const g = settings.gradient || DEFAULTS.gradient;
+        $('#brcs-mode-solid').classList.toggle('active', !g.enabled);
+        $('#brcs-mode-grad').classList.toggle('active', g.enabled);
+        $('#brcs-grad-box').style.display = g.enabled ? 'block' : 'none';
+        $('#brcs-g1').value = g.color1;
+        $('#brcs-g2').value = g.color2;
+        $('#brcs-gangle').value = g.angle;
+        $('#brcs-gangle-val').textContent = g.angle;
+        $('#brcs-gopacity').value = g.cardOpacity;
+        $('#brcs-gopacity-val').textContent = g.cardOpacity;
+        $('#brcs-grad-preview').style.background = `linear-gradient(${g.angle}deg, ${g.color1}, ${g.color2})`;
     }
         function makeId(prefix) {
         return `${prefix}_${Date.now()}_${Math.random().toString(36).slice(2, 8)}`;
