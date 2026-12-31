@@ -1,23 +1,16 @@
 // ==UserScript==
 // @name         BLACK RUSSIA | Custom Studio
 // @namespace    https://forum.blackrussia.online/userscripts/br-custom-studio
-// @version      1.1.0
+// @version      1.2.0
 // @description  Личная панель оформления, CSS, шаблонов ответов и инструментов темы для форума BLACK RUSSIA.
 // @author       Lew Grozny
 // @match        https://forum.blackrussia.online/*
+// @updateURL    https://raw.githubusercontent.com/DmAS711/BR-Custom-Studio/main/BR_Custom_Studio.user.js
+// @downloadURL  https://raw.githubusercontent.com/DmAS711/BR-Custom-Studio/main/BR_Custom_Studio.user.js
 // @run-at       document-idle
 // @grant        none
 // @license      MIT
 // ==/UserScript==
-
-(() => {
-    'use strict';
-
-    const STORAGE_KEY = 'brCustomStudio_v1';
-    const DEFAULTS = {
-        theme: 'blackRed',
-        colors: {
-            background: '#101116',
             card: '#1b1d25',
             text: '#f1f2f6',
             accent: '#e53946'
