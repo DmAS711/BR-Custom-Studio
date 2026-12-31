@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         BLACK RUSSIA | Custom Studio
 // @namespace    https://forum.blackrussia.online/userscripts/br-custom-studio
-// @version      1.2.2
+// @version      1.2.3
 // @description  Личная панель оформления, CSS, шаблонов ответов и инструментов темы для форума BLACK RUSSIA.
 // @author       Lew Grozny
 // @match        https://forum.blackrussia.online/*
