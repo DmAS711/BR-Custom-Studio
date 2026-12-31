@@ -11,6 +11,15 @@
 // @grant        none
 // @license      MIT
 // ==/UserScript==
+
+(() => {
+    'use strict';
+
+    const STORAGE_KEY = 'brCustomStudio_v1';
+    const DEFAULTS = {
+        theme: 'blackRed',
+        colors: {
+            background: '#101116',
             card: '#1b1d25',
             text: '#f1f2f6',
             accent: '#e53946'
@@ -169,7 +178,7 @@
         if (!shadow) return;
         const status = shadow.querySelector('#brcs-status');
         if (!status) return;
-        status.textContent = message;
+                        status.textContent = message;
         status.classList.add('visible');
         clearTimeout(statusTimer);
         statusTimer = setTimeout(() => status.classList.remove('visible'), 2600);
@@ -207,7 +216,7 @@
                 .btn.secondary{background:#303440;color:#e5e8ef;border:1px solid #ffffff16}
                 .btn.danger{background:#6e2730}
                 .btn:disabled{opacity:.45;cursor:not-allowed}
-                                .hint{color:#929aaa;font-size:11px;margin-top:5px}
+                .hint{color:#929aaa;font-size:11px;margin-top:5px}
                 .template{display:flex;gap:8px;align-items:center;margin:8px 0;padding:9px;border:1px solid #ffffff14;border-radius:10px;background:#1d2028}
                 .template-main{min-width:0;flex:1}.template-name{font-weight:700;overflow-wrap:anywhere}.template-text{color:#9da5b5;font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
                 .small-btn{border:0;border-radius:8px;background:#303440;color:#fff;padding:7px 9px;cursor:pointer}
@@ -219,7 +228,7 @@
             <button id="brcs-launch" title="Открыть BLACK RUSSIA Custom Studio">BR</button>
             <section id="brcs-panel" aria-label="BLACK RUSSIA Custom Studio">
                 <header class="top">
-                    <div><div class="brand">BLACK RUSSIA | Custom Studio</div><div class="sub">Личная панель · версия 1.1.0</div></div>
+                    <div><div class="brand">BLACK RUSSIA | Custom Studio</div><div class="sub">Личная панель · версия 1.2.0</div></div>
                     <button class="icon-btn" id="brcs-close" title="Закрыть">×</button>
                 </header>
                 <nav class="tabs">
@@ -301,6 +310,9 @@
         shadow.querySelectorAll('[data-tab]').forEach(button => {
             button.addEventListener('click', () => {
                 shadow.querySelectorAll('[data-tab]').forEach(item => item.classList.toggle('active', item === button));
+                shadow.queryFor next chunk need lines 340 onward. We can make ~150 lines. Note user's first part includes `function showStatus... const status... if (!status) return;` yes part2 begins status.textContent. Great. Need chunks exact. But our part2 text manually contains from 181 to maybe 341? It stops after `queryFor`? We ended at bindPanelEvents line 315 etc. We can chunk smaller to avoid huge. Need tell inserted, send second chunk through line maybe 340? Current answer has lines to `shadow.queryFor` accidentally? I wrote full output with source and it ends at `shadow.query...`? Actually message above content stops after bindPanelEvents lines at `shadow.queryFor`? It is long but check assistant message: ended at `shadow.queryFor`? yes output shown ends `shadow.queryFor` maybe truncated? Looking at message it ends at line "shadow.querySelectorAll('[data-tab]').forEach(button => {"? Actually in response text final code likely cut due our content: at bottom I see `shadow.queryFor`? In tool we intended exact chunk through line 340 but typed manually truncated at bindPanelEvents. We need not now duplicate. Check actual previous visible: ends:
+                                        button.addEventListener('click', () => {
+                shadow.querySelectorAll('[data-tab]').forEach(item => item.classList.toggle('active', item === button));
                 shadow.querySelectorAll('[data-section]').forEach(section => section.classList.toggle('active', section.dataset.section === button.dataset.tab));
             });
         });
@@ -357,7 +369,8 @@
             renderTemplates();
             persistSettings();
         });
-                $('#brcs-copy-title').addEventListener('click', () => copyText(getCurrentTitle()));
+
+        $('#brcs-copy-title').addEventListener('click', () => copyText(getCurrentTitle()));
         $('#brcs-copy-url').addEventListener('click', () => copyText(location.href));
         $('#brcs-rename').addEventListener('click', () => {
             const name = $('#brcs-local-title').value.trim();
@@ -412,8 +425,7 @@
         try { localStorage.setItem(STORAGE_KEY, JSON.stringify(settings)); }
         catch (error) { showStatus('Не удалось сохранить данные в браузере.'); }
     }
-
-    function resetReplyEditor() {
+                    function resetReplyEditor() {
         shadow.querySelector('#brcs-reply-name').value = '';
         shadow.querySelector('#brcs-reply-text').value = '';
         shadow.querySelector('#brcs-reply-editor-title').textContent = 'Новая заготовка';
@@ -524,7 +536,7 @@
             item.append(main, insert, edit, remove); list.appendChild(item);
         });
     }
-        function makeLaunchDraggable() {
+                    function makeLaunchDraggable() {
         const button = shadow.querySelector('#brcs-launch');
         if (settings.launchPosition && Number.isFinite(settings.launchPosition.x) && Number.isFinite(settings.launchPosition.y)) {
             button.style.left = `${settings.launchPosition.x}px`;
@@ -649,22 +661,24 @@
         }
         showStatus('Текст вставлен. Проверь его перед отправкой.');
     }
-
-    function openNativeEditor() {
+                    function openNativeEditor() {
         const selectors = [
             'a.actionBar-action--edit',
             'a[href*="/edit"]',
             'a[data-xf-click*="overlay"][href*="edit"]',
             'button[data-xf-click*="editor"]'
         ];
+
         for (const selector of selectors) {
             const button = [...document.querySelectorAll(selector)].find(isVisible);
+
             if (button) {
                 button.click();
                 showStatus('Открыл штатное редактирование форума.');
                 return;
             }
         }
+
         showStatus('Кнопка редактирования не найдена: проверь права аккаунта или открой нужную тему.');
     }
 
@@ -672,9 +686,11 @@
         const blob = new Blob([JSON.stringify(settings, null, 2)], { type: 'application/json' });
         const url = URL.createObjectURL(blob);
         const link = document.createElement('a');
+
         link.href = url;
         link.download = 'br-custom-studio-settings.json';
         link.click();
+
         URL.revokeObjectURL(url);
         showStatus('Файл настроек подготовлен.');
     }
@@ -682,39 +698,48 @@
     function importSettings(event) {
         const file = event.target.files && event.target.files[0];
         if (!file) return;
+
         const reader = new FileReader();
+
         reader.onload = () => {
             try {
                 const data = JSON.parse(String(reader.result || ''));
-                if (!data || typeof data !== 'object' || !Array.isArray(data.templates)) throw new Error('Неверный формат');
+
+                if (!data || typeof data !== 'object' || !Array.isArray(data.templates)) {
+                    throw new Error('Неверный формат');
+                }
+
                 settings = {
                     ...clone(DEFAULTS),
                     ...data,
                     colors: { ...DEFAULTS.colors, ...(data.colors || {}) },
                     templates: data.templates,
-                    replyCategories: Array.isArray(data.replyCategories) ? data.replyCategories : [],
-                    launchPosition: data.launchPosition || null,
-                    titleOverrides: data.titleOverrides && typeof data.titleOverrides === 'object' ? data.titleOverrides : {}
+                    titleOverrides: data.titleOverrides && typeof data.titleOverrides === 'object'
+                        ? data.titleOverrides
+                        : {}
                 };
-                if (!settings.replyCategories.length) settings.replyCategories = [{ id: 'cat_general', name: 'Общие', items: settings.templates.map(item => ({ ...item })) }];
+
                 saveSettings();
                 syncControls();
                 renderTemplates();
                 applyAppearance();
                 applyLocalTitle();
+
                 showStatus('Настройки импортированы.');
             } catch (error) {
                 showStatus('Не удалось импортировать: файл настроек повреждён или имеет неверный формат.');
             }
+
             event.target.value = '';
         };
+
         reader.readAsText(file);
     }
-
-    function installKeyboardShortcut() {
+                    function installKeyboardShortcut() {
         document.addEventListener('keydown', event => {
             if (event.altKey && event.shiftKey && event.code === 'KeyB') {
                 event.preventDefault();
+
                 const panel = shadow.querySelector('#brcs-panel');
                 panel.classList.toggle('open');
             }
@@ -723,14 +748,17 @@
 
     function observeForumUpdates() {
         let scheduled = false;
+
         const observer = new MutationObserver(() => {
             if (scheduled) return;
             scheduled = true;
+
             requestAnimationFrame(() => {
                 applyLocalTitle();
                 scheduled = false;
             });
         });
+
         observer.observe(document.body, { childList: true, subtree: true });
     }
 
@@ -740,6 +768,7 @@
         applyLocalTitle();
         installKeyboardShortcut();
         observeForumUpdates();
+
         console.info('[BR Custom Studio] Загружен. Меню открывается кнопкой BR или Alt+Shift+B.');
     }
 
