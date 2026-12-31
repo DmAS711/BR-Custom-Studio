@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         BLACK RUSSIA | Custom Studio
 // @namespace    https://forum.blackrussia.online/userscripts/br-custom-studio
-// @version      1.2.3
+// @version      1.2.4
 // @description  Личная панель оформления, CSS, шаблонов ответов и инструментов темы для форума BLACK RUSSIA.
 // @author       Lew Grozny
 // @match        https://forum.blackrussia.online/*
@@ -32,18 +32,6 @@
             angle: 135,
             cardOpacity: 65
         },
-        fontSize: 14,
-        compact: false,
-        customCSS: '',
-        templates: [
-            { id: 'welcome', name: 'Приветствие', text: 'Здравствуйте! Спасибо за обращение.' },
-            { id: 'details', name: 'Запрос подробностей', text: 'Пожалуйста, предоставьте дополнительные подробности.' },
-            { id: 'thanks', name: 'Благодарность', text: 'Спасибо за предоставленную информацию!' }
-        ],
-        replyCategories: [],
-        launchPosition: null,
-        titleOverrides: {}
-    };
         fontSize: 14,
         compact: false,
         customCSS: '',
@@ -94,10 +82,6 @@
                 ...saved,
                 colors: { ...DEFAULTS.colors, ...(saved.colors || {}) },
                 gradient: { ...DEFAULTS.gradient, ...(saved.gradient || {}) }, // <-- вставить сюда
-                templates: Array.isArray(saved.templates) ? saved.templates : clone(DEFAULTS.templates),
-                ...clone(DEFAULTS),
-                ...saved,
-                colors: { ...DEFAULTS.colors, ...(saved.colors || {}) },
                 templates: Array.isArray(saved.templates) ? saved.templates : clone(DEFAULTS.templates),
                 replyCategories: Array.isArray(saved.replyCategories) ? saved.replyCategories : [],
                 launchPosition: saved.launchPosition && typeof saved.launchPosition === 'object'
