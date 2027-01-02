@@ -1,8 +1,8 @@
 // ==UserScript==
 // @name         BLACK RUSSIA | Custom Studio
 // @namespace    https://forum.blackrussia.online/
-// @version      1.2.8
-// @description  Персональное оформление BLACK RUSSIA + оформленные шаблоны ответов и управление темами.
+// @version      1.2.9
+// @description  Персональное оформление BLACK RUSSIA + белые шаблоны ответов и управление темами.
 // @author       Lew Grozny
 // @match        https://forum.blackrussia.online/*
 // @run-at       document-idle
@@ -2032,90 +2032,90 @@ title: 'Одобренные',
 {
 title: 'DM',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.19.[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещен DM (DeathMatch) — убийство или нанесение урона без веской IC причины[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4] | Jail 60 минут[/SIZE][/FONT][/COLOR]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.19.[/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещен DM (DeathMatch) — убийство или нанесение урона без веской IC причины[/SIZE][/FONT][FONT=book antiqua][SIZE=4] | Jail 60 минут[/SIZE][/FONT]<br><br>" +
 "[LIST]<br><br>" +
-"[*][LEFT][FONT=book antiqua][COLOR=rgb(255, 0, 0)][SIZE=4]Примечание: [/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4]разрешен ответный DM в целях защиты, обязательно иметь видео доказательство в случае наказания администрации, нанесение урона по транспорту также является нарушением данного пункта правил.[/SIZE][/COLOR][/FONT][/LEFT]<br><br>" +
-"[*][LEFT][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4]нанесение урона с целью защиты особняка или его территории, а также нанесение урона после ДТП не является веской IC причиной, для войны семей предусмотрено отдельное системное мероприятие.[/SIZE][/FONT][/COLOR][/LEFT]<br><br>" +
+"[*][LEFT][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][SIZE=4]разрешен ответный DM в целях защиты, обязательно иметь видео доказательство в случае наказания администрации, нанесение урона по транспорту также является нарушением данного пункта правил.[/SIZE][/FONT][/LEFT]<br><br>" +
+"[*][LEFT][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][FONT=book antiqua][SIZE=4]нанесение урона с целью защиты особняка или его территории, а также нанесение урона после ДТП не является веской IC причиной, для войны семей предусмотрено отдельное системное мероприятие.[/SIZE][/FONT][/LEFT]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'MG',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.18. [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещен MG (MetaGaming) — использование ООС информации, которую Ваш персонаж никак не мог получить в IC процессе[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4] | Mute 30 минут[/SIZE][/FONT][/COLOR]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.18. [/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещен MG (MetaGaming) — использование ООС информации, которую Ваш персонаж никак не мог получить в IC процессе[/SIZE][/FONT][FONT=book antiqua][SIZE=4] | Mute 30 минут[/SIZE][/FONT]<br><br>" +
 '[LIST]<br><br>' +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4]использование смайлов в виде символов «))», «=D» запрещено в IC чате.[/SIZE][/FONT][/COLOR]<br><br>" +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Примечание:[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] телефонное общение также является IC чатом.[/SIZE][/FONT][/COLOR]<br><br>" +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Примечание:[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] за написанный однократно вопросительный «?» или восклицательный «!» знак в IC чате, наказание не выдается.[/SIZE][/FONT][/COLOR]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][FONT=book antiqua][SIZE=4]использование смайлов в виде символов «))», «=D» запрещено в IC чате.[/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Примечание:[/SIZE][/FONT][FONT=book antiqua][SIZE=4] телефонное общение также является IC чатом.[/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Примечание:[/SIZE][/FONT][FONT=book antiqua][SIZE=4] за написанный однократно вопросительный «?» или восклицательный «!» знак в IC чате, наказание не выдается.[/SIZE][/FONT]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'edit v svoix cgelyax',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.18. [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещено редактировать поданные объявления в личных целях заменяя текст объявления на несоответствующий отправленному игроком [/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4] | Ban 7 дней + ЧС организации[/SIZE][/FONT][/COLOR]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.18. [/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещено редактировать поданные объявления в личных целях заменяя текст объявления на несоответствующий отправленному игроком [/SIZE][/FONT][FONT=book antiqua][SIZE=4] | Ban 7 дней + ЧС организации[/SIZE][/FONT]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'ТК',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]2.15.[/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua] Запрещен TK (Team Kill) — убийство члена своей или союзной фракции, организации без наличия какой-либо IC причины[/FONT][/SIZE][/COLOR][COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua] | Jail 60 минут / Warn (за два и более убийства)[/FONT][/SIZE][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[SIZE=4][FONT=book antiqua]2.15.[/FONT][/SIZE][SIZE=4][FONT=book antiqua] Запрещен TK (Team Kill) — убийство члена своей или союзной фракции, организации без наличия какой-либо IC причины[/FONT][/SIZE][SIZE=4][FONT=book antiqua] | Jail 60 минут / Warn (за два и более убийства)[/FONT][/SIZE]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'SК',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]2.16. [/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua] Запрещен SK (Spawn Kill) — убийство или нанесение урона на титульной территории любой фракции / организации, на месте появления игрока, а также на выходе из закрытых интерьеров и около них[/FONT][/SIZE][/COLOR][COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua] | Jail 60 минут / Warn (за два и более убийства) [/FONT][/SIZE][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[SIZE=4][FONT=book antiqua]2.16. [/FONT][/SIZE][SIZE=4][FONT=book antiqua] Запрещен SK (Spawn Kill) — убийство или нанесение урона на титульной территории любой фракции / организации, на месте появления игрока, а также на выходе из закрытых интерьеров и около них[/FONT][/SIZE][SIZE=4][FONT=book antiqua] | Jail 60 минут / Warn (за два и более убийства) [/FONT][/SIZE]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Рынок в ГОСС',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]3.22. [/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua] Запрещено публиковать любые объявления в помещениях государственных организаций вне зависимости от чата (IC или OOC) [/FONT][/SIZE][/COLOR][COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]| Mute 30 минут[/FONT][/SIZE][/COLOR]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[SIZE=4][FONT=book antiqua]3.22. [/FONT][/SIZE][SIZE=4][FONT=book antiqua] Запрещено публиковать любые объявления в помещениях государственных организаций вне зависимости от чата (IC или OOC) [/FONT][/SIZE][SIZE=4][FONT=book antiqua]| Mute 30 минут[/FONT][/SIZE]<br><br>" +
 '[LIST]<br><br>' +
-"[*][COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]Пример: [/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua]в помещении центральной больницы писать в чат: «Продам эксклюзивную шапку дешево!!!»[/FONT][/SIZE][/COLOR]<br><br>" +
+"[*][SIZE=4][FONT=book antiqua]Пример: [/FONT][/SIZE][SIZE=4][FONT=book antiqua]в помещении центральной больницы писать в чат: «Продам эксклюзивную шапку дешево!!!»[/FONT][/SIZE]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'CAPS',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]3.02. [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещено использование верхнего регистра (CapsLock) при написании любого текста в любом чате[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4] | Mute 30 минут [/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]3.02. [/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещено использование верхнего регистра (CapsLock) при написании любого текста в любом чате[/SIZE][/FONT][FONT=book antiqua][SIZE=4] | Mute 30 минут [/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
@@ -2123,254 +2123,254 @@ status: false,
 title:
 'DB',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua]2.13. [/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua] Запрещен DB (DriveBy) — намеренное убийство / нанесение урона без веской IC причины на любом виде транспорта [/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua]| Jail 60 минут[/FONT][/COLOR]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Исключение:[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] разрешается на территории проведения мероприятия по захвату упавшего семейного контейнера.[/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua]2.13. [/FONT][FONT=book antiqua] Запрещен DB (DriveBy) — намеренное убийство / нанесение урона без веской IC причины на любом виде транспорта [/FONT][FONT=book antiqua]| Jail 60 минут[/FONT]<br><br>" +
+"[FONT=book antiqua][SIZE=4]Исключение:[/SIZE][/FONT][FONT=book antiqua][SIZE=4] разрешается на территории проведения мероприятия по захвату упавшего семейного контейнера.[/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'NRP обман',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(255, 0, 0)]2.05.[/COLOR][COLOR=rgb(209, 213, 216)] Запрещены любые OOC обманы и их попытки, а также любые IC обманы с нарушением Role Play правил и логики[/COLOR][COLOR=rgb(255, 0, 0)] | PermBan[/COLOR][/SIZE][/FONT]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.05. Запрещены любые OOC обманы и их попытки, а также любые IC обманы с нарушением Role Play правил и логики | PermBan[/SIZE][/FONT]<br><br>" +
 '[LIST]<br><br>' +
-"[*][FONT=book antiqua][SIZE=4][COLOR=rgb(255, 0, 0)]Примечание: [/COLOR][COLOR=rgb(209, 213, 216)]после IC договоренности получить денежные средства и сразу же выйти из игры с целью обмана игрока, или же, договорившись через OOC чат (/n), точно также получить денежные средства и сразу же выйти из игры и тому подобные ситуации.[/COLOR][/SIZE][/FONT]<br><br>" +
-"[*][FONT=book antiqua][SIZE=4][COLOR=rgb(255, 0, 0)]Примечание: [/COLOR][COLOR=rgb(209, 213, 216)]разблокировка игрового аккаунта нарушителя будет возможна только в случае возврата полной суммы причиненного ущерба, либо непосредственно самого имущества, которое было украдено (по решению обманутой стороны).[/COLOR][/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Примечание: после IC договоренности получить денежные средства и сразу же выйти из игры с целью обмана игрока, или же, договорившись через OOC чат (/n), точно также получить денежные средства и сразу же выйти из игры и тому подобные ситуации.[/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Примечание: разблокировка игрового аккаунта нарушителя будет возможна только в случае возврата полной суммы причиненного ущерба, либо непосредственно самого имущества, которое было украдено (по решению обманутой стороны).[/SIZE][/FONT]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'NRP поведение',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[SIZE=4][COLOR=rgb(255, 0, 0)][FONT=book antiqua]2.01. [/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua] Запрещено поведение, нарушающее нормы процессов Role Play режима игры[/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua] | Jail 30 минут[/FONT][/COLOR][/SIZE]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[SIZE=4][FONT=book antiqua]2.01. [/FONT][FONT=book antiqua] Запрещено поведение, нарушающее нормы процессов Role Play режима игры[/FONT][FONT=book antiqua] | Jail 30 минут[/FONT][/SIZE]<br><br>" +
 '[LIST]<br><br>' +
-"[*][SIZE=4][COLOR=rgb(255, 0, 0)][FONT=book antiqua]Примечание: [/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua]ездить на крышах транспортных средств, бегать или ходить по столам в казино, целенаправленная провокация сотрудников правоохранительных органов с целью развлечения, целенаправленная помеха в проведении различных собеседований и так далее.[/FONT][/COLOR][/SIZE]<br><br>" +
+"[*][SIZE=4][FONT=book antiqua]Примечание: [/FONT][FONT=book antiqua]ездить на крышах транспортных средств, бегать или ходить по столам в казино, целенаправленная провокация сотрудников правоохранительных органов с целью развлечения, целенаправленная помеха в проведении различных собеседований и так далее.[/FONT][/SIZE]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Уход от RP',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]2.02. [/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua] Запрещено целенаправленно уходить от Role Play процесса всеразличными способами [/FONT][/SIZE][/COLOR][COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]| Jail 30 минут / Warn[/FONT][/SIZE][/COLOR]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[SIZE=4][FONT=book antiqua]2.02. [/FONT][/SIZE][SIZE=4][FONT=book antiqua] Запрещено целенаправленно уходить от Role Play процесса всеразличными способами [/FONT][/SIZE][SIZE=4][FONT=book antiqua]| Jail 30 минут / Warn[/FONT][/SIZE]<br><br>" +
 '[LIST]<br><br>' +
-"[*][COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]Примечание: [/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua]уходить в AFK при остановке транспортного средства правоохранительными органами, выходить из игры для избежания смерти, выходить из игры во время процесса задержания или ареста, полное игнорирование отыгровок другого игрока, которые так или иначе могут коснуться Вашего персонажа. Уходить в интерьер или зеленую зону во время перестрелки с целью избежать смерти или уйти от Role Play процесса и так далее.[/FONT][/SIZE][/COLOR]<br><br>" +
+"[*][SIZE=4][FONT=book antiqua]Примечание: [/FONT][/SIZE][SIZE=4][FONT=book antiqua]уходить в AFK при остановке транспортного средства правоохранительными органами, выходить из игры для избежания смерти, выходить из игры во время процесса задержания или ареста, полное игнорирование отыгровок другого игрока, которые так или иначе могут коснуться Вашего персонажа. Уходить в интерьер или зеленую зону во время перестрелки с целью избежать смерти или уйти от Role Play процесса и так далее.[/FONT][/SIZE]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'NRP Drive',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.03. [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещен NonRP Drive — вождение любого транспортного средства в невозможных для него условиях, а также вождение в неправдоподобной манере[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4] | Jail 30 минут[/SIZE][/FONT][/COLOR]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.03. [/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещен NonRP Drive — вождение любого транспортного средства в невозможных для него условиях, а также вождение в неправдоподобной манере[/SIZE][/FONT][FONT=book antiqua][SIZE=4] | Jail 30 минут[/SIZE][/FONT]<br><br>" +
 '[LIST]<br><br>' +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Примечание:[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] езда на скутере по горам, езда на любом транспортном средстве по встречным полосам, нарушая все правила дорожного движения без какой-либо причины, намеренное создание аварийных ситуаций на дорогах и так далее.[/SIZE][/FONT][/COLOR]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Примечание:[/SIZE][/FONT][FONT=book antiqua][SIZE=4] езда на скутере по горам, езда на любом транспортном средстве по встречным полосам, нарушая все правила дорожного движения без какой-либо причины, намеренное создание аварийных ситуаций на дорогах и так далее.[/SIZE][/FONT]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Аморал',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[SIZE=4][FONT=book antiqua][COLOR=rgb(255, 0, 0)]2.08. [/COLOR][COLOR=rgb(209, 213, 216)] Запрещена любая форма аморальных действий сексуального характера в сторону игроков[/COLOR][COLOR=rgb(255, 0, 0)] | Jail 30 минут / Warn[/COLOR][/FONT][/SIZE]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[SIZE=4][FONT=book antiqua]2.08.  Запрещена любая форма аморальных действий сексуального характера в сторону игроков | Jail 30 минут / Warn[/FONT][/SIZE]<br><br>" +
 '[LIST]<br><br>' +
-"[*][SIZE=4][FONT=book antiqua][COLOR=rgb(255, 0, 0)]Исключение: [/COLOR][COLOR=rgb(209, 213, 216)]обоюдное согласие обеих сторон.[/COLOR][/FONT][/SIZE]<br><br>" +
+"[*][SIZE=4][FONT=book antiqua]Исключение: обоюдное согласие обеих сторон.[/FONT][/SIZE]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Слив склада',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]2.09.[/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua] Запрещено сливать склад фракции / семьи путем взятия большого количества ресурсов или превышая допустимый лимит, установленный лидером[/FONT][/SIZE][/COLOR][COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua] | Ban 15 - 30 дней / PermBan[/FONT][/SIZE][/COLOR]<br><br>"+
-"[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]Примечания:[/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua] в описании семьи должны быть указаны условия взаимодействия со складом. Если лидер семьи предоставил неограниченный доступ к складу и забыл снять его, администрация не несет ответственности за возможные последствия. Жалобы по данному пункту правил принимаются только от лидера семьи[/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]Примечания:[/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua] исключение всех или части игроков из состава семьи без ведома лидера также считается сливом[/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[SIZE=4][FONT=book antiqua]2.09.[/FONT][/SIZE][SIZE=4][FONT=book antiqua] Запрещено сливать склад фракции / семьи путем взятия большого количества ресурсов или превышая допустимый лимит, установленный лидером[/FONT][/SIZE][SIZE=4][FONT=book antiqua] | Ban 15 - 30 дней / PermBan[/FONT][/SIZE]<br><br>"+
+"[SIZE=4][FONT=book antiqua]Примечания:[/FONT][/SIZE][SIZE=4][FONT=book antiqua] в описании семьи должны быть указаны условия взаимодействия со складом. Если лидер семьи предоставил неограниченный доступ к складу и забыл снять его, администрация не несет ответственности за возможные последствия. Жалобы по данному пункту правил принимаются только от лидера семьи[/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT]<br><br>" +
+"[SIZE=4][FONT=book antiqua]Примечания:[/FONT][/SIZE][SIZE=4][FONT=book antiqua] исключение всех или части игроков из состава семьи без ведома лидера также считается сливом[/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Mass DM',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(255, 0, 0)]2.20. [/COLOR][COLOR=rgb(209, 213, 216)] Запрещен Mass DM (Mass DeathMatch) — убийство или нанесение урона без веской IC причины трем игрокам и более[/COLOR][COLOR=rgb(255, 0, 0)] | Warn / Ban 3 - 7 дней[/COLOR] [/SIZE][/FONT]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.20.  Запрещен Mass DM (Mass DeathMatch) — убийство или нанесение урона без веской IC причины трем игрокам и более | Warn / Ban 3 - 7 дней [/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Bagouse',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[SIZE=4][FONT=book antiqua][COLOR=rgb(255, 0, 0)]2.21.[/COLOR][COLOR=rgb(209, 213, 216)] Запрещено пытаться обходить игровую систему или использовать любые баги сервера[/COLOR][COLOR=rgb(255, 0, 0)] | Ban 15 - 30 дней / PermBan[/COLOR][/FONT][/SIZE]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[SIZE=4][FONT=book antiqua]2.21. Запрещено пытаться обходить игровую систему или использовать любые баги сервера | Ban 15 - 30 дней / PermBan[/FONT][/SIZE]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Bagouse Anim',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[SIZE=4][FONT=book antiqua][COLOR=rgb(255, 0, 0)]2.55. [/COLOR][COLOR=rgb(209, 213, 216)] Запрещается багоюз связанный с анимацией в любых проявлениях. [/COLOR][COLOR=rgb(255, 0, 0)]| Jail 60 / 120 минут[/COLOR][/FONT][/SIZE]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[SIZE=4][FONT=book antiqua]2.55.  Запрещается багоюз связанный с анимацией в любых проявлениях. | Jail 60 / 120 минут[/FONT][/SIZE]<br><br>" +
 '[LIST]<br><br>' +
-"[*][SIZE=4][FONT=book antiqua][COLOR=rgb(255, 0, 0)]Пример: [/COLOR][COLOR=rgb(209, 213, 216)]если игрок, используя баг, убирает ограничение на использование оружия в зеленой зоне, сбивает темп стрельбы, либо быстро перемещается во время войны за бизнес или во время перестрелки на мероприятии с семейными контейнерами, последует наказание в виде Jail на 120 минут. Данное наказание используется в случаях, когда, используя ошибку, было получено преимущество перед другими игроками.[/COLOR][/FONT][/SIZE]<br><br>" +
-"[*][SIZE=4][FONT=book antiqua][COLOR=rgb(255, 0, 0)]Пример: [/COLOR][COLOR=rgb(209, 213, 216)]если игрок использует баги, связанные с анимацией, и при этом не влияет на игровой процесс других игроков, а также не получает преимущество перед другими игроками, последует наказание в виде Jail на 60 минут.[/COLOR][/FONT][/SIZE]<br><br>" +
+"[*][SIZE=4][FONT=book antiqua]Пример: если игрок, используя баг, убирает ограничение на использование оружия в зеленой зоне, сбивает темп стрельбы, либо быстро перемещается во время войны за бизнес или во время перестрелки на мероприятии с семейными контейнерами, последует наказание в виде Jail на 120 минут. Данное наказание используется в случаях, когда, используя ошибку, было получено преимущество перед другими игроками.[/FONT][/SIZE]<br><br>" +
+"[*][SIZE=4][FONT=book antiqua]Пример: если игрок использует баги, связанные с анимацией, и при этом не влияет на игровой процесс других игроков, а также не получает преимущество перед другими игроками, последует наказание в виде Jail на 60 минут.[/FONT][/SIZE]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'OOC оск',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(255, 0, 0)]3.03. [/COLOR][COLOR=rgb(209, 213, 216)] Любые формы оскорблений, издевательств, расизма, дискриминации, религиозной враждебности, сексизма в OOC чате запрещены[/COLOR][COLOR=rgb(255, 0, 0)] | Mute 30 минут[/COLOR] [/SIZE][/FONT]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]3.03.  Любые формы оскорблений, издевательств, расизма, дискриминации, религиозной враждебности, сексизма в OOC чате запрещены | Mute 30 минут [/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Упом род',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(255, 0, 0)]3.04. [/COLOR][COLOR=rgb(209, 213, 216)] Запрещено оскорбление или косвенное упоминание родных вне зависимости от чата (IC или OOC) [/COLOR][COLOR=rgb(255, 0, 0)]| Mute 120 минут / Ban 7 - 15 дней[/COLOR][/SIZE][/FONT]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]3.04.  Запрещено оскорбление или косвенное упоминание родных вне зависимости от чата (IC или OOC) | Mute 120 минут / Ban 7 - 15 дней[/SIZE][/FONT]<br><br>" +
 '[LIST]<br><br>' +
-"[*][FONT=book antiqua][SIZE=4][COLOR=rgb(255, 0, 0)]Примечание:[/COLOR][COLOR=rgb(209, 213, 216)] термин «MQ» расценивается, как упоминание родных.[/COLOR][/SIZE][/FONT]<br><br>" +
-"[*][FONT=book antiqua][SIZE=4][COLOR=rgb(255, 0, 0)]Исключение: [/COLOR][COLOR=rgb(209, 213, 216)]если упоминание родных было совершено в ходе Role Play процесса и не содержало в себе прямого или завуалированного оскорбления.[/COLOR][/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Примечание: термин «MQ» расценивается, как упоминание родных.[/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Исключение: если упоминание родных было совершено в ходе Role Play процесса и не содержало в себе прямого или завуалированного оскорбления.[/SIZE][/FONT]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Flood',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]3.05.[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещен флуд — 3 и более повторяющихся сообщений от одного и того же игрока[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4] | Mute 30 минут[/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]3.05.[/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещен флуд — 3 и более повторяющихся сообщений от одного и того же игрока[/SIZE][/FONT][FONT=book antiqua][SIZE=4] | Mute 30 минут[/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Слив ГЧ',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]3.08. [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещены любые формы «слива» посредством использования глобальных чатов [/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| PermBan[/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]3.08. [/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещены любые формы «слива» посредством использования глобальных чатов [/SIZE][/FONT][FONT=book antiqua][SIZE=4]| PermBan[/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'ooc угрозы',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[SIZE=4][FONT=book antiqua][COLOR=rgb(255, 0, 0)]2.37.[/COLOR][COLOR=rgb(209, 213, 216)] Запрещены OOC угрозы, в том числе и завуалированные [/COLOR][COLOR=rgb(255, 0, 0)]| Mute 120 минут / Ban 7 дней [/COLOR][/FONT][/SIZE]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[SIZE=4][FONT=book antiqua]2.37. Запрещены OOC угрозы, в том числе и завуалированные | Mute 120 минут / Ban 7 дней [/FONT][/SIZE]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Выдача за адм',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]3.10.[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещена выдача себя за администратора, если таковым не являетесь [/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| Ban 7 - 15 дней[/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]3.10.[/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещена выдача себя за администратора, если таковым не являетесь [/SIZE][/FONT][FONT=book antiqua][SIZE=4]| Ban 7 - 15 дней[/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Введение в заблуж',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.32.[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещено введение в заблуждение, обман администрации на всех ресурсах проекта [/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| Ban 7 - 15 дней[/SIZE][/FONT][/COLOR]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]Пример:[/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua] подделка доказательств, искажение информации в свою пользу, предоставление неполной информации о ситуации[/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]Примечания:[/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua] за подделку доказательств по решению руководства сервера может быть выдана перманентная блокировка, как на аккаунт, с которого совершен обман, так и на все аккаунты нарушителя. [/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| Permban.[/SIZE][/FONT][/COLOR]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]Примечания:[/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua] за предоставление услуг по прохождению обзвонов на различные должности, а также за услуги, облегчающие процесс обзвона, может быть выдан чёрный список проекта.[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| PermBan + ЧС проекта[/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.32.[/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещено введение в заблуждение, обман администрации на всех ресурсах проекта [/SIZE][/FONT][FONT=book antiqua][SIZE=4]| Ban 7 - 15 дней[/SIZE][/FONT]<br><br>" +
+"[SIZE=4][FONT=book antiqua]Пример:[/FONT][/SIZE][SIZE=4][FONT=book antiqua] подделка доказательств, искажение информации в свою пользу, предоставление неполной информации о ситуации[/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT]<br><br>" +
+"[SIZE=4][FONT=book antiqua]Примечания:[/FONT][/SIZE][SIZE=4][FONT=book antiqua] за подделку доказательств по решению руководства сервера может быть выдана перманентная блокировка, как на аккаунт, с которого совершен обман, так и на все аккаунты нарушителя. [/SIZE][/FONT][FONT=book antiqua][SIZE=4]| Permban.[/SIZE][/FONT]<br><br>" +
+"[SIZE=4][FONT=book antiqua]Примечания:[/FONT][/SIZE][SIZE=4][FONT=book antiqua] за предоставление услуг по прохождению обзвонов на различные должности, а также за услуги, облегчающие процесс обзвона, может быть выдан чёрный список проекта.[/SIZE][/FONT][FONT=book antiqua][SIZE=4]| PermBan + ЧС проекта[/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'польз уязв правил',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.33.[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещено пользоваться уязвимостью правил [/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| Ban 15 дней [/SIZE][/FONT][/COLOR]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]Примечания:[/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua] грок объясняет свою невиновность тем, что какой-либо пункт правил недостаточно расписан, но вина очевидна. Либо его действия формально не нарушают конкретного пункта, но всё же наносят ущерб другим игрокам или игровой системе.[/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.33.[/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещено пользоваться уязвимостью правил [/SIZE][/FONT][FONT=book antiqua][SIZE=4]| Ban 15 дней [/SIZE][/FONT]<br><br>" +
+"[SIZE=4][FONT=book antiqua]Примечания:[/FONT][/SIZE][SIZE=4][FONT=book antiqua] грок объясняет свою невиновность тем, что какой-либо пункт правил недостаточно расписан, но вина очевидна. Либо его действия формально не нарушают конкретного пункта, но всё же наносят ущерб другим игрокам или игровой системе.[/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'конфликты ooc и ic',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.35.[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] На игровых серверах запрещено устраивать IC и OOC конфликты на почве разногласия о национальности и / или религии совершенно в любом формате[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| Mute 120 минут / Ban 7 дней [/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.35.[/SIZE][/FONT][FONT=book antiqua][SIZE=4] На игровых серверах запрещено устраивать IC и OOC конфликты на почве разногласия о национальности и / или религии совершенно в любом формате[/SIZE][/FONT][FONT=book antiqua][SIZE=4]| Mute 120 минут / Ban 7 дней [/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'переносить конфликты',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.36.[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещено переносить конфликты из IC в OOC и наоборот[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| Warn [/SIZE][/FONT][/COLOR]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.36.[/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещено переносить конфликты из IC в OOC и наоборот[/SIZE][/FONT][FONT=book antiqua][SIZE=4]| Warn [/SIZE][/FONT]<br><br>" +
 '[LIST]<br><br>' +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4]все межфракционные конфликты решаются главными следящими администраторами.[/SIZE][/FONT][/COLOR]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][FONT=book antiqua][SIZE=4]все межфракционные конфликты решаются главными следящими администраторами.[/SIZE][/FONT]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status:
 false,
@@ -2378,247 +2378,247 @@ false,
 {
 title: 'злоуп нарушениями',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.39.[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Злоупотребление нарушениями правил сервера[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| Ban 7 - 30 дней [/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.39.[/SIZE][/FONT][FONT=book antiqua][SIZE=4] Злоупотребление нарушениями правил сервера[/SIZE][/FONT][FONT=book antiqua][SIZE=4]| Ban 7 - 30 дней [/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'продажа промо',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.43.[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещена продажа / обмен / покупка поощрительной составляющей от лица проекта, будь то бонус-код, либо промокод, который выдается безвозмездно игрокам в целях промоакций[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| Mute 120 минут [/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.43.[/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещена продажа / обмен / покупка поощрительной составляющей от лица проекта, будь то бонус-код, либо промокод, который выдается безвозмездно игрокам в целях промоакций[/SIZE][/FONT][FONT=book antiqua][SIZE=4]| Mute 120 минут [/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'неув к адм и оск адм',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.54.[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещено неуважительное обращение, оскорбление, неадекватное поведение, угрозы в любом их проявлении по отношению к администрации[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| Mute 180 минут [/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.54.[/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещено неуважительное обращение, оскорбление, неадекватное поведение, угрозы в любом их проявлении по отношению к администрации[/SIZE][/FONT][FONT=book antiqua][SIZE=4]| Mute 180 минут [/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'помеха работе',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]3.01.[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] 2.04. Запрещены любые действия способные привести к помехам в игровом процессе, а также выполнению работ, если они этого не предусматривают и если эти действия выходят за рамки игрового процесса данной работы.[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]|  Ban 10 дней / Обнуление аккаунта (при повторном нарушении) [/SIZE][/FONT][/COLOR]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]3.01.[/SIZE][/FONT][FONT=book antiqua][SIZE=4] 2.04. Запрещены любые действия способные привести к помехам в игровом процессе, а также выполнению работ, если они этого не предусматривают и если эти действия выходят за рамки игрового процесса данной работы.[/SIZE][/FONT][FONT=book antiqua][SIZE=4]|  Ban 10 дней / Обнуление аккаунта (при повторном нарушении) [/SIZE][/FONT]<br><br>" +
 '[LIST]<br><br>' +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Пример: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] таран дальнобойщиков, инкассаторов под разными предлогами. [/SIZE][/FONT][/COLOR]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Пример: [/SIZE][/FONT][FONT=book antiqua][SIZE=4] таран дальнобойщиков, инкассаторов под разными предлогами. [/SIZE][/FONT]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Полит/религ пропаганда',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]3.18.[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещено политическое и религиозное пропагандирование [/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| Mute 120 минут / Ban 10 дней[/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]3.18.[/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещено политическое и религиозное пропагандирование [/SIZE][/FONT][FONT=book antiqua][SIZE=4]| Mute 120 минут / Ban 10 дней[/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Транслит',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[SIZE=4][COLOR=rgb(255, 0, 0)][FONT=book antiqua]3.20.[/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua] Запрещено использование транслита в любом из чатов[/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua] | Mute 30 минут[/FONT][/COLOR][/SIZE]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[SIZE=4][FONT=book antiqua]3.20.[/FONT][FONT=book antiqua] Запрещено использование транслита в любом из чатов[/FONT][FONT=book antiqua] | Mute 30 минут[/FONT][/SIZE]<br><br>" +
 '[LIST]<br><br>' +
-"[*][SIZE=4][COLOR=rgb(255, 0, 0)][FONT=book antiqua]Пример: [/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua]«Privet», «Kak dela», «Narmalna».[/FONT][/COLOR][/SIZE]<br><br>" +
+"[*][SIZE=4][FONT=book antiqua]Пример: [/FONT][FONT=book antiqua]«Privet», «Kak dela», «Narmalna».[/FONT][/SIZE]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Реклама промо',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]3.21.[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещается реклама промокодов в игре, а также их упоминание в любом виде во всех чатах. [/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| Ban 30 дней[/SIZE][/FONT][/COLOR]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]3.21.[/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещается реклама промокодов в игре, а также их упоминание в любом виде во всех чатах. [/SIZE][/FONT][FONT=book antiqua][SIZE=4]| Ban 30 дней[/SIZE][/FONT]<br><br>" +
 '[LIST]<br><br>' +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4]чаты семейные, строительных компаний, транспортных компаний, фракционные чаты, IC, OOC, VIP и так далее.[/SIZE][/FONT][/COLOR]<br><br>" +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Исключение: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4]промокоды, предоставленные разработчиками, а также распространяемые через официальные ресурсы проекта.[/SIZE][/FONT][/COLOR]<br><br>" +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Пример: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4]если игрок упомянет промокод, распространяемый через официальную публичную страницу ВКонтакте либо через официальный Discord в любом из чатов, наказание ему не выдается.[/SIZE][/FONT][/COLOR]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][FONT=book antiqua][SIZE=4]чаты семейные, строительных компаний, транспортных компаний, фракционные чаты, IC, OOC, VIP и так далее.[/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Исключение: [/SIZE][/FONT][FONT=book antiqua][SIZE=4]промокоды, предоставленные разработчиками, а также распространяемые через официальные ресурсы проекта.[/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Пример: [/SIZE][/FONT][FONT=book antiqua][SIZE=4]если игрок упомянет промокод, распространяемый через официальную публичную страницу ВКонтакте либо через официальный Discord в любом из чатов, наказание ему не выдается.[/SIZE][/FONT]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Сборка/Читы',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.22. [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещено хранить / использовать / распространять стороннее программное обеспечение или любые другие средства, позволяющие получить преимущество над другими игроками[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4] | Ban 15 - 30 дней / PermBan[/SIZE][/FONT][/COLOR]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.22. [/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещено хранить / использовать / распространять стороннее программное обеспечение или любые другие средства, позволяющие получить преимущество над другими игроками[/SIZE][/FONT][FONT=book antiqua][SIZE=4] | Ban 15 - 30 дней / PermBan[/SIZE][/FONT]<br><br>" +
 '[LIST]<br><br>' +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4]запрещено внесение любых изменений в оригинальные файлы игры.[/SIZE][/FONT][/COLOR]<br><br>" +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Исключение: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4]разрешено изменение шрифта, его размера и длины чата (кол-во строк).[/SIZE][/FONT][/COLOR]<br><br>" +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Исключение: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4]блокировка за включенный счетчик FPS не выдается.[/SIZE][/FONT][/COLOR]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][FONT=book antiqua][SIZE=4]запрещено внесение любых изменений в оригинальные файлы игры.[/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Исключение: [/SIZE][/FONT][FONT=book antiqua][SIZE=4]разрешено изменение шрифта, его размера и длины чата (кол-во строк).[/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Исключение: [/SIZE][/FONT][FONT=book antiqua][SIZE=4]блокировка за включенный счетчик FPS не выдается.[/SIZE][/FONT]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Реклама',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]2.31. [/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua] Запрещено рекламировать на серверах любые проекты, серверы, сайты, сторонние Discord-серверы, YouTube каналы и тому подобное[/FONT][/SIZE][/COLOR][COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua] | Ban 7 дней / PermBan [/FONT][/SIZE][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[SIZE=4][FONT=book antiqua]2.31. [/FONT][/SIZE][SIZE=4][FONT=book antiqua] Запрещено рекламировать на серверах любые проекты, серверы, сайты, сторонние Discord-серверы, YouTube каналы и тому подобное[/FONT][/SIZE][SIZE=4][FONT=book antiqua] | Ban 7 дней / PermBan [/FONT][/SIZE]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'обман адм',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(255, 0, 0)]2.32. [/COLOR][COLOR=rgb(209, 213, 216)] Запрещено введение в заблуждениеи и обман на всех ресурсах проекта [/COLOR][COLOR=rgb(255, 0, 0)]| Ban 7 - 30 дней / PermBan[/COLOR][/SIZE][/FONT]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.32.  Запрещено введение в заблуждениеи и обман на всех ресурсах проекта | Ban 7 - 30 дней / PermBan[/SIZE][/FONT]<br><br>" +
 '[LIST]<br><br>' +
-"[*][FONT=book antiqua][SIZE=4][COLOR=rgb(255, 0, 0)]Пример: [/COLOR][COLOR=rgb(209, 213, 216)]подделка доказательств, искажение информации в свою пользу, оскорбление администрации в репорт, обвинение администраторов без доказательств и т.д.[/COLOR][/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Пример: подделка доказательств, искажение информации в свою пользу, оскорбление администрации в репорт, обвинение администраторов без доказательств и т.д.[/SIZE][/FONT]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Оск проекта' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]Здравствуйте, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту строгих правил серверов:[/SIZE][/FONT][/COLOR] [/I]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(255, 0, 0)]2.40. [/COLOR][COLOR=rgb(209, 213, 216)] Запрещены совершенно любые деструктивные действия по отношению к проекту: неконструктивная критика, призывы покинуть проект, попытки нарушить развитие проекта или любые другие действия, способные привести к помехам в игровом процессе [/COLOR][COLOR=rgb(255, 0, 0)]| Mute 300 минут / Ban 30 дней (Ban выдается по согласованию с главным администратором)[/COLOR][/SIZE][/FONT]<br><br> " +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb( 0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman ][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]' ,
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту строгих правил серверов:[/SIZE][/FONT] [/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.40.  Запрещены совершенно любые деструктивные действия по отношению к проекту: неконструктивная критика, призывы покинуть проект, попытки нарушить развитие проекта или любые другие действия, способные привести к помехам в игровом процессе | Mute 300 минут / Ban 30 дней (Ban выдается по согласованию с главным администратором)[/SIZE][/FONT]<br><br> " +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman ][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]' ,
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'ЕПП',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.46. [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещено ездить по полям на любом транспорте[/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4] | Jail 30 минут[/SIZE][/FONT][/COLOR]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.46. [/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещено ездить по полям на любом транспорте[/SIZE][/FONT][FONT=book antiqua][SIZE=4] | Jail 30 минут[/SIZE][/FONT]<br><br>" +
 '[LIST]<br><br>' +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Исключение:[/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] разрешено передвижение на кроссовых мотоциклах и внедорожниках.[/SIZE][/FONT][/COLOR]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Исключение:[/SIZE][/FONT][FONT=book antiqua][SIZE=4] разрешено передвижение на кроссовых мотоциклах и внедорожниках.[/SIZE][/FONT]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'ЕПП Фура и инкос',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[FONT=book antiqua][COLOR=rgb(255, 0, 0)][SIZE=4]2.47. [/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4] Запрещено ездить по полям на грузовом транспорте, инкассаторских машинах (работа дальнобойщика, инкассатора)[/SIZE][/COLOR][COLOR=rgb(255, 0, 0)][SIZE=4] | Jail 60 минут[/SIZE][/COLOR][/FONT]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.47. [/SIZE][SIZE=4] Запрещено ездить по полям на грузовом транспорте, инкассаторских машинах (работа дальнобойщика, инкассатора)[/SIZE][SIZE=4] | Jail 60 минут[/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Прогул Р/Д',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту правил государственных структур:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua]1.13.[/FONT][/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4][FONT=book antiqua] Запрещено находиться в форме внутри казино, а также устраиваться на сторонние работы в форме фракции[/FONT][/SIZE][/COLOR][COLOR=rgb(255, 0, 0)][SIZE=4][FONT=book antiqua] | Jail 30 минут[/FONT][/SIZE][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту правил государственных структур:[/SIZE][/FONT][/I]<br><br>" +
+"[SIZE=4][FONT=book antiqua]1.13.[/FONT][/SIZE][SIZE=4][FONT=book antiqua] Запрещено находиться в форме внутри казино, а также устраиваться на сторонние работы в форме фракции[/FONT][/SIZE][SIZE=4][FONT=book antiqua] | Jail 30 минут[/FONT][/SIZE]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'NRP В/Ч',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту правил нападения на военную часть:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2. [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] За нарушение правил нападения на Военную Часть выдаётся предупреждение [/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| Jail 30 минут (NonRP нападение) / Warn (Для сотрудников ОПГ)[/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту правил нападения на военную часть:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2. [/SIZE][/FONT][FONT=book antiqua][SIZE=4] За нарушение правил нападения на Военную Часть выдаётся предупреждение [/SIZE][/FONT][FONT=book antiqua][SIZE=4]| Jail 30 минут (NonRP нападение) / Warn (Для сотрудников ОПГ)[/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'NRP ограб/похищение',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по общим правилам ограблений и похищений.[/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по общим правилам ограблений и похищений.[/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Тех. спецу',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][I][FONT=times new roman][SIZE=4]Ваша жалоба переадресована [/SIZE][/FONT][/I][/COLOR][COLOR=rgb(255, 102, 0)][I][FONT=times new roman][SIZE=4]Техническому Специалисту[/SIZE][/FONT][/I][/COLOR][COLOR=rgb(209, 213, 216)][I][FONT=times new roman][SIZE=4], ожидайте ответа в данной теме.[/SIZE][/FONT]<br><br>" +
-"[FONT=times new roman][SIZE=4]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/SIZE][/FONT][/I][/COLOR]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Ваша жалоба переадресована [/SIZE][/FONT][/I][I][FONT=times new roman][SIZE=4]Техническому Специалисту[/SIZE][/FONT][/I][I][FONT=times new roman][SIZE=4], ожидайте ответа в данной теме.[/SIZE][/FONT]<br><br>" +
+"[FONT=times new roman][SIZE=4]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]',
 prefix: TEX_PREFIX,
 status: true,
 },
 {
 title: 'Мат в вип',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]3.23. [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещено использование нецензурных слов, в том числе завуалированных и литературных в VIP чате [/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| Mute 30 минут[/SIZE][/FONT][/COLOR]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]3.23. [/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещено использование нецензурных слов, в том числе завуалированных и литературных в VIP чате [/SIZE][/FONT][FONT=book antiqua][SIZE=4]| Mute 30 минут[/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Покупка/продажа ИВ',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Игрок будете наказаны по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]2.28. [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] Запрещена покупка/продажа внутриигровой валюты в любых ее проявлениях за реальные деньги [/SIZE][/FONT][/COLOR][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]| PermBan с обнулением аккаунта + ЧС проекта[/SIZE][/FONT][/COLOR]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Игрок будете наказаны по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.28. [/SIZE][/FONT][FONT=book antiqua][SIZE=4] Запрещена покупка/продажа внутриигровой валюты в любых ее проявлениях за реальные деньги [/SIZE][/FONT][FONT=book antiqua][SIZE=4]| PermBan с обнулением аккаунта + ЧС проекта[/SIZE][/FONT]<br><br>" +
 '[LIST]<br><br>' +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] любые попытки покупки/продажи, попытки поинтересоваться о ней у другого игрока и прочее - наказуемы. [/SIZE][/FONT][/COLOR]<br><br>" +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] нельзя обменивать донат валюту (например, рубли, пополненные через сайт) на игровые ценности и наоборот; [/SIZE][/FONT][/COLOR]<br><br>" +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Пример: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] пополнение донат-счёта другого игрока в обмен на игровую валюту или другие ценности запрещено.; [/SIZE][/FONT][/COLOR]<br><br>" +
-  "[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] продавать или обменивать игровые ценности, которые были куплены за донат-валюту, не запрещено.; [/SIZE][/FONT][/COLOR]<br><br>" +
-"[*][COLOR=rgb(255, 0, 0)][FONT=book antiqua][SIZE=4]Исключение: [/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4] покупка игровой валюты или ценностей через официальный сайт разрешена.. [/SIZE][/FONT][/COLOR]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][FONT=book antiqua][SIZE=4] любые попытки покупки/продажи, попытки поинтересоваться о ней у другого игрока и прочее - наказуемы. [/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][FONT=book antiqua][SIZE=4] нельзя обменивать донат валюту (например, рубли, пополненные через сайт) на игровые ценности и наоборот; [/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Пример: [/SIZE][/FONT][FONT=book antiqua][SIZE=4] пополнение донат-счёта другого игрока в обмен на игровую валюту или другие ценности запрещено.; [/SIZE][/FONT]<br><br>" +
+  "[*][FONT=book antiqua][SIZE=4]Примечание: [/SIZE][/FONT][FONT=book antiqua][SIZE=4] продавать или обменивать игровые ценности, которые были куплены за донат-валюту, не запрещено.; [/SIZE][/FONT]<br><br>" +
+"[*][FONT=book antiqua][SIZE=4]Исключение: [/SIZE][/FONT][FONT=book antiqua][SIZE=4] покупка игровой валюты или ценностей через официальный сайт разрешена.. [/SIZE][/FONT]<br><br>" +
 "[/LIST]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Продажа должн казино',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-"[FONT=book antiqua][COLOR=rgb(255, 0, 0)][SIZE=4]2.01. [/SIZE][/COLOR][COLOR=rgb(209, 213, 216)][SIZE=4] Владельцу и менеджерам казино и ночного клуба запрещено принимать работников за денежные средства на должность охранника, крупье или механика.[/SIZE][/COLOR][COLOR=rgb(255, 0, 0)][SIZE=4] | Ban 3 - 5 дней.[/SIZE][/COLOR][/FONT]<br><br>" +
-"[I][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][/COLOR][COLOR=rgb(0, 255, 255)][FONT=times new roman][SIZE=4][/SIZE][/FONT][/COLOR][COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/COLOR][/I]<br><br>" +
-'[COLOR=rgb(51, 204, 51)][FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[I][FONT=times new roman][SIZE=4]Нарушитель буден наказан по следующему пункту общих правил серверов:[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4]2.01. [/SIZE][SIZE=4] Владельцу и менеджерам казино и ночного клуба запрещено принимать работников за денежные средства на должность охранника, крупье или механика.[/SIZE][SIZE=4] | Ban 3 - 5 дней.[/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Приятной игры на BLACK RUSSIA [/SIZE][/FONT][FONT=times new roman][SIZE=4][/SIZE][/FONT][FONT=times new roman][SIZE=4].[/SIZE][/FONT][/I]<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Одобрено.[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
@@ -2628,223 +2628,223 @@ title: 'Отказы',
 {
 title: 'Не логируется',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4][I]По данным доказательствам нельзя выдать наказание игроку. Все нарушения должны быть подтверждены через определенные ресурсы, а не только по предоставленным доказательствам.[/I][/SIZE][/FONT]<br><br>" +
-"[I][FONT=times new roman][SIZE=4]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/SIZE][/FONT][/I][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[FONT=times new roman][SIZE=4][I]По данным доказательствам нельзя выдать наказание игроку. Все нарушения должны быть подтверждены через определенные ресурсы, а не только по предоставленным доказательствам.[/I][/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Недостаточно док-в',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4][I]Недостаточно доказательств для корректного рассмотрения вашей жалобы.[/I][/SIZE][/FONT]<br><br>" +
-"[I][FONT=times new roman][SIZE=4]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/SIZE][/FONT][/I][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[FONT=times new roman][SIZE=4][I]Недостаточно доказательств для корректного рассмотрения вашей жалобы.[/I][/SIZE][/FONT]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Отсутствуют док-ва',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][SIZE=4][FONT=times new roman][I]Отсутствуют доказательства - следовательно, рассмотрению не подлежит. Загрузите доказательства на фото-видео хостинги YouTube, Imgur, Yapx и так далее.[/I][/FONT][/SIZE]<br><br>" +
-"[I][FONT=times new roman][SIZE=4]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/SIZE][/FONT][/I][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Отсутствуют доказательства - следовательно, рассмотрению не подлежит. Загрузите доказательства на фото-видео хостинги YouTube, Imgur, Yapx и так далее.[/I][/FONT][/SIZE]<br><br>" +
+"[I][FONT=times new roman][SIZE=4]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/SIZE][/FONT][/I]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Док-ва в соц. сетях',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][SIZE=4][FONT=times new roman][I]Доказательства в социальных сетях и т.д. не принимаются. Загрузите доказательства на фото-видео хостинги YouTube,Imgur, Yapx и так далее.[/I][/FONT][/SIZE]<br><br>" +
-"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Доказательства в социальных сетях и т.д. не принимаются. Загрузите доказательства на фото-видео хостинги YouTube,Imgur, Yapx и так далее.[/I][/FONT][/SIZE]<br><br>" +
+"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Нарушений нет',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4][I]Нарушений со стороны игрока не было замечено.<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[FONT=times new roman][SIZE=4][I]Нарушений со стороны игрока не было замечено.<br><br>" +
 "Внимательно изучите общие правила серверов - [/I][URL='https://forum.blackrussia.online/index.php?threads/Общие-правила-серверов.312571/']*Нажмите сюда*[/URL]<br><br>" +
-"[I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+"[I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Нет time',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4][I]На доказательствах отсутствуют дата и время [/I]([/SIZE][/FONT][FONT=courier new][SIZE=4]/time[/SIZE][/FONT][FONT=times new roman][SIZE=4])[I] - следовательно, рассмотрению не подлежит.<br><br>" +
-"Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][COLOR=rgb(209, 213, 216)].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[FONT=times new roman][SIZE=4][I]На доказательствах отсутствуют дата и время [/I]([/SIZE][/FONT][FONT=courier new][SIZE=4]/time[/SIZE][/FONT][FONT=times new roman][SIZE=4])[I] - следовательно, рассмотрению не подлежит.<br><br>" +
+"Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Док-ва отредакт',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4][I]Доказательства были подвергнуты редактированию - следовательно, рассмотрению не подлежит.<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[FONT=times new roman][SIZE=4][I]Доказательства были подвергнуты редактированию - следовательно, рассмотрению не подлежит.<br><br>" +
 "Загрузите оригиналы видеозаписи/скриншотов, создав новую тему в данном разделе.<br><br>" +
-"Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+"Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Док-ва обрываются',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4][I]Ваша видеозапись обрывается. Загрузите полную видеозапись на видео-хостинг YouTube.<br><br>" +
-"Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[FONT=times new roman][SIZE=4][I]Ваша видеозапись обрывается. Загрузите полную видеозапись на видео-хостинг YouTube.<br><br>" +
+"Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Некорректный текст оск мат' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][SIZE=4][FONT=times new roman][I]В вашей жалобе присутствует некорректный текст.[/FONT][/SIZE]<br><br>" +
-"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты этой темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br> <br>" +
-"[FONT=times new roman][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]' ,
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]В вашей жалобе присутствует некорректный текст.[/FONT][/SIZE]<br><br>" +
+"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты этой темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br> <br>" +
+"[FONT=times new roman][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]' ,
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Нет таймкодов' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][SIZE=4][FONT=times new roman][I]Ваша жалоба отказана, т.к в ней нету таймкодов. Если видео длится больше 3-ех минут - Вы должны указать таймкоды нарушений.[/FONT][/SIZE]<br><br>" +
-"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты этой темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br> <br>" +
-"[FONT=times new roman][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]' ,
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша жалоба отказана, т.к в ней нету таймкодов. Если видео длится больше 3-ех минут - Вы должны указать таймкоды нарушений.[/FONT][/SIZE]<br><br>" +
+"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты этой темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br> <br>" +
+"[FONT=times new roman][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]' ,
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'прошло 3 дня' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE ][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][SIZE=4][FONT=times new roman][I]Ваша жалоба отказана, т.к с момента нарушения прошло более 72-ух часов.[/FONT][/SIZE]<br><br>" +
-"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты этой темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br> <br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]' ,
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE ][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша жалоба отказана, т.к с момента нарушения прошло более 72-ух часов.[/FONT][/SIZE]<br><br>" +
+"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты этой темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br> <br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]' ,
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'от 3-его лица' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][SIZE=4][FONT=times new roman][I]Ваша жалоба отказана, т.к она написана от 3-его лица.[/FONT][/SIZE]<br><br>" +
-"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты этой темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br> <br>" +
-"[FONT=times new roman][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]' ,
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша жалоба отказана, т.к она написана от 3-его лица.[/FONT][/SIZE]<br><br>" +
+"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты этой темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br> <br>" +
+"[FONT=times new roman][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]' ,
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'уже был ответ' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][SIZE=4][FONT=times new roman][I]Ваша жалоба отказана, т.к ранее уже был дан ответ.[/FONT][/SIZE]<br><br>" +
-"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты этой темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br> <br>" +
-"[FONT=times new roman][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]' ,
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша жалоба отказана, т.к ранее уже был дан ответ.[/FONT][/SIZE]<br><br>" +
+"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты этой темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br> <br>" +
+"[FONT=times new roman][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]' ,
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'уже был наказан' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][SIZE=4][FONT=times new roman][I]Ваша жалоба отказана, т.к нарушитель уже был наказан ранее.[/FONT][/SIZE]<br><br>" +
-"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты этой темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br> <br>" +
-"[FONT=times new roman][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]' ,
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша жалоба отказана, т.к нарушитель уже был наказан ранее.[/FONT][/SIZE]<br><br>" +
+"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты этой темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br> <br>" +
+"[FONT=times new roman][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]' ,
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Не по форме',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][SIZE=4][FONT=times new roman][I]Ваша жалоба составлена не по форме. Внимательно прочитайте правила подачи жалоб на игроков, закрепленные в этом разделе.[/I][/FONT][/SIZE]<br><br>" +
-"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша жалоба составлена не по форме. Внимательно прочитайте правила подачи жалоб на игроков, закрепленные в этом разделе.[/I][/FONT][/SIZE]<br><br>" +
+"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Нет доступа',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][SIZE=4][FONT=times new roman][I]Ваши доказательства не доступны к просмотру. Загрузите доказательства на фото-видео хостинги YouTube,Imgur, Yapx и так далее.[/I][/FONT][/SIZE]<br><br>" +
-"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваши доказательства не доступны к просмотру. Загрузите доказательства на фото-видео хостинги YouTube,Imgur, Yapx и так далее.[/I][/FONT][/SIZE]<br><br>" +
+"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Жб на сотрудников',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][SIZE=4][FONT=times new roman][I]Напишите вашу жалобу в раздел 'Жалобы на сотрудников'. [/I][/FONT][/SIZE]<br><br>" +
-"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Напишите вашу жалобу в раздел 'Жалобы на сотрудников'. [/I][/FONT][/SIZE]<br><br>" +
+"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'В ЖБ на адм',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][SIZE=4][FONT=times new roman][I]Вы ошиблись разделом, обратитесь в раздел жалоб на администрацию - [/I][URL='https://forum.blackrussia.online/index.php?forums/%D0%96%D0%B0%D0%BB%D0%BE%D0%B1%D1%8B-%D0%BD%D0%B0-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8E.952/']*Нажмите сюда*[/URL][/FONT][/SIZE]<br><br>" +
-"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты данной темы в этом разделе, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Вы ошиблись разделом, обратитесь в раздел жалоб на администрацию - [/I][URL='https://forum.blackrussia.online/index.php?forums/%D0%96%D0%B0%D0%BB%D0%BE%D0%B1%D1%8B-%D0%BD%D0%B0-%D0%B0%D0%B4%D0%BC%D0%B8%D0%BD%D0%B8%D1%81%D1%82%D1%80%D0%B0%D1%86%D0%B8%D1%8E.952/']*Нажмите сюда*[/URL][/FONT][/SIZE]<br><br>" +
+"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты данной темы в этом разделе, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Нужен фрапс',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][SIZE=4][FONT=times new roman][I]Для рассмотрения вашей жалобы нужно видео-доказательство. [/I][/FONT][/SIZE]<br><br>" +
-"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Для рассмотрения вашей жалобы нужно видео-доказательство. [/I][/FONT][/SIZE]<br><br>" +
+"[FONT=times new roman][SIZE=4][I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Долг через трейд',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4][I]Нарушений со стороны игрока не было замечено, т.к. долги даются только через банк.<br><br>" +
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[FONT=times new roman][SIZE=4][I]Нарушений со стороны игрока не было замечено, т.к. долги даются только через банк.<br><br>" +
 "Внимательно изучите общие правила серверов - [/I][URL='https://forum.blackrussia.online/index.php?threads/Общие-правила-серверов.312571/']*Нажмите сюда*[/URL]<br><br>" +
-"[I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-"[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[COLOR=rgb(255, 0, 0)][SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE][/COLOR]',
+"[I]Просьба не создавать дубликаты данной темы, иначе ваш форумный аккаунт может быть заблокирован.[/I][/SIZE][/FONT]<br><br>" +
+"[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]<br><br>" +
+'[SIZE=4][FONT=times new roman][I]Отказано.[/I][/FONT][/SIZE]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
@@ -2854,158 +2854,158 @@ title: 'RolePlay биографии',
 {
 title: 'Одобрена',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография одобрена.[/COLOR][/I][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография одобрена.[/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'Отказана',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/SIZE][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана.[/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/SIZE][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана.<br><br>" +
+"Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/I][/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Заголовок не по форме' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана т.к заголовок оформлен неправильно. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана т.к заголовок оформлен неправильно. <br><br>" +
+"Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Не по форме' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана т.к она составлена не по форме. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана т.к она составлена не по форме. <br><br>" +
+"Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Не дополнил' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана т.к вы ее не дополнили. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана т.к вы ее не дополнили. <br><br>" +
+"Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Неграмотная' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана т.к она оформлена неграмотно. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана т.к она оформлена неграмотно. <br><br>" +
+"Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'От 3-его лица' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана т.к она написана от 3-его лица. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана т.к она написана от 3-его лица. <br><br>" +
+"Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Уже одобрена' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана т.к она уже была одобрена. [/COLOR]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана т.к она уже была одобрена. <br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Супергерой' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана т.к вы приписали суперспособности своему персонажу. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана т.к вы приписали суперспособности своему персонажу. <br><br>" +
+"Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Копипаст' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана т.к вы ее скопировали у другого человека. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана т.к вы ее скопировали у другого человека. <br><br>" +
+"Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
  },
 {
 title : 'нонрп ник' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана т.к у вас NonRP NickName. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана т.к у вас NonRP NickName. <br><br>" +
+"Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'ник англ' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана т.к ваш NickName должен быть написан на русском языке. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана т.к ваш NickName должен быть написан на русском языке. <br><br>" +
+"Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'дата рождения с годом' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана т.к дата рождения не совпадает с возрастом. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана т.к дата рождения не совпадает с возрастом. <br><br>" +
+"Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'семья не полнос.' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана т.к ваша семья расписана не полностью. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана т.к ваша семья расписана не полностью. <br><br>" +
+"Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'дата рождения не полнос.' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - биография отказана т.к ваша дата рождения расписана не полностью. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - биография отказана т.к ваша дата рождения расписана не полностью. <br><br>" +
+"Внимательно прочитайте правила создания RP - биографий закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'На доработке',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4][I]В вашей RolePlay - биографии недостаточно информации.<br><br>" +
-"Даю вам 24 часа на ее дополнение.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[FONT=times new roman][SIZE=4][I]В вашей RolePlay - биографии недостаточно информации.<br><br>" +
+"Даю вам 24 часа на ее дополнение.[/I][/SIZE][/FONT]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: PIN_PREFIX,
 status: true,
 },
@@ -3015,9 +3015,9 @@ title: 'RP организации'
 {
 title: 'одобрено',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - организация одобрена.[/COLOR][/I][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - организация одобрена.[/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 
@@ -3025,87 +3025,87 @@ status: false,
 {
 title : 'не туда' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - организация отказана т.к вы не туда попали. [/COLOR]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - организация отказана т.к вы не туда попали. <br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'не по форме' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - организация отказана т.к она составлена не по форме. [/COLOR]<br><br>"+
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - организация отказана т.к она составлена не по форме. <br><br>"+
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'отказ' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - организация отказана. [/COLOR]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - организация отказана. <br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title: 'На доработке',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4][I]В вашей RolePlay - организации недостаточно информации.<br><br>" +
-"Даю вам 24 часа на ее дополнение.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[FONT=times new roman][SIZE=4][I]В вашей RolePlay - организации недостаточно информации.<br><br>" +
+"Даю вам 24 часа на ее дополнение.[/I][/SIZE][/FONT]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: PIN_PREFIX,
 status: true,
 },
 {
 title : 'ник англ' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - организация отказана т.к ваш все никнеймы должны быть написаны на русском языке. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - организаций закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - организация отказана т.к ваш все никнеймы должны быть написаны на русском языке. <br><br>" +
+"Внимательно прочитайте правила создания RP - организаций закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Неграмотная' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - организаций отказана т.к она оформлена неграмотно. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - организаций закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - организаций отказана т.к она оформлена неграмотно. <br><br>" +
+"Внимательно прочитайте правила создания RP - организаций закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Копипаст' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - организация отказана т.к вы ее скопировали у другого человека. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - организаций закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - организация отказана т.к вы ее скопировали у другого человека. <br><br>" +
+"Внимательно прочитайте правила создания RP - организаций закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Не дополнил' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - организация отказана т.к вы ее не дополнили. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - организаций закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - организация отказана т.к вы ее не дополнили. <br><br>" +
+"Внимательно прочитайте правила создания RP - организаций закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Заголовок не по форме' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - организация отказана т.к заголовок оформлен неправильно. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - организаций закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - организация отказана т.к заголовок оформлен неправильно. <br><br>" +
+"Внимательно прочитайте правила создания RP - организаций закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
@@ -3115,36 +3115,36 @@ title: 'RP ситуации'
 {
 title: 'одобрено',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - ситуация одобрена.[/COLOR][/I][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - ситуация одобрена.[/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: ACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'не туда' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - ситуация отказана т.к вы не туда попали. [/COLOR]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - ситуация отказана т.к вы не туда попали. <br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'не по форме' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - ситуация отказана т.к она составлена не по форме. [/COLOR]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - ситуация отказана т.к она составлена не по форме. <br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'отказ' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - ситуация отказана. [/COLOR]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - ситуация отказана. <br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix:
 UNACCEPT_PREFIX,
 status: false,
@@ -3152,60 +3152,60 @@ status: false,
 {
 title: 'На доработке',
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[COLOR=rgb(209, 213, 216)][FONT=times new roman][SIZE=4][I]В вашей RolePlay - ситуации недостаточно информации.<br><br>" +
-"Даю вам 24 часа на ее дополнение.[/I][/SIZE][/FONT][/COLOR]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[FONT=times new roman][SIZE=4][I]В вашей RolePlay - ситуации недостаточно информации.<br><br>" +
+"Даю вам 24 часа на ее дополнение.[/I][/SIZE][/FONT]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: PIN_PREFIX,
 status: true,
 },
 {
 title : 'ник англ' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - ситуация отказана т.к ваш все никнеймы должны быть написаны на русском языке. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - ситуаций закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - ситуация отказана т.к ваш все никнеймы должны быть написаны на русском языке. <br><br>" +
+"Внимательно прочитайте правила создания RP - ситуаций закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Неграмотная' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - ситуация отказана т.к она оформлена неграмотно. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - ситуаций закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - ситуация отказана т.к она оформлена неграмотно. <br><br>" +
+"Внимательно прочитайте правила создания RP - ситуаций закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Копипаст' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - ситуация отказана т.к вы ее скопировали у другого человека. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - ситуаций закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)[/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - ситуация отказана т.к вы ее скопировали у другого человека. <br><br>" +
+"Внимательно прочитайте правила создания RP - ситуаций закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Не дополнил' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - ситуация отказана т.к вы ее не дополнили. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - ситуаций закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - ситуация отказана т.к вы ее не дополнили. <br><br>" +
+"Внимательно прочитайте правила создания RP - ситуаций закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
 {
 title : 'Заголовок не по форме' ,
 content:
-'[COLOR=rgb(255, 0, 0)][FONT=times new roman][SIZE=4][I]{{ greeting }}, уважаемый {{ user.mention }}.[/I][/FONT][/COLOR]<br><br>' +
-"[SIZE=4][FONT=times new roman][I][COLOR=rgb(209, 213, 216)]Ваша RolePlay - ситуация отказана т.к заголовок оформлен неправильно. [/COLOR]<br><br>" +
-"[COLOR=rgb(209, 213, 216)]Внимательно прочитайте правила создания RP - ситуаций закрепленные в данном разделе [/COLOR][/I][COLOR=rgb(209, 213, 216)][/COLOR][/FONT][/SIZE]<br><br>" +
-'[FONT=book antiqua][SIZE=4][COLOR=rgb(209, 213, 216)][I]Приятной игры на BLACK RUSSIA [/I][/COLOR][I][COLOR=rgb(0, 255, 255)][/COLOR][/I][/SIZE][/FONT][COLOR=rgb(209, 213, 216)][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT][/COLOR]',
+'[FONT=times new roman][SIZE=4][I]Доброго времени суток, {{ user.mention }}.[/I][/FONT]<br><br>' +
+"[SIZE=4][FONT=times new roman][I]Ваша RolePlay - ситуация отказана т.к заголовок оформлен неправильно. <br><br>" +
+"Внимательно прочитайте правила создания RP - ситуаций закрепленные в данном разделе [/I][/FONT][/SIZE]<br><br>" +
+'[FONT=book antiqua][SIZE=4][I]Приятной игры на BLACK RUSSIA [/I][I][/I][/SIZE][/FONT][FONT=book antiqua][SIZE=4][I].[/SIZE][/FONT]',
 prefix: UNACCEPT_PREFIX,
 status: false,
 },
@@ -3312,6 +3312,8 @@ function formatAnswerContent(content) {
     // Normalize every imported template to one consistent typography/alignment.
     // Strip existing FONT/italic/alignment tags first to avoid nested conflicts.
     const normalized = String(content)
+        .replace(/\[\s*COLOR\s*=[^\]]*\]/gi, '')
+        .replace(/\[\s*\/\s*COLOR\s*\]/gi, '')
         .replace(/\[\/?\s*FONT(?:\s*=[^\]]*)?\s*\]/gi, '')
         .replace(/\[\/?\s*I\s*\]/gi, '')
         .replace(/\[\/?\s*(?:LEFT|RIGHT|CENTER)\s*\]/gi, '');
